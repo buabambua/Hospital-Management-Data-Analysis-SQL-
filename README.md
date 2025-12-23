@@ -15,7 +15,7 @@ The database consists of 5 interconnected tables:
 
 # Key Insights & Features
 In this project, I developed queries to address key business questions:
-Revenue Analysis: Analyzed total monthly revenue using strftime and SUM to track growth trends.
-Doctor Performance (KPI): Measured individual doctor performance based on the number of unique appointments (COUNT DISTINCT) and total revenue generated.
-Patient Reliability: Tracked the "No-show" rate to provide data-driven insights for improving appointment reminder systems.
-Data View: Created a VIEW to simplify monthly revenue reporting for recurring use.
+- Revenue Analysis: Analyzed total monthly revenue using strftime and SUM to track growth trends.
+- Doctor Performance (KPI): Measured individual doctor performance based on the number of unique appointments (COUNT DISTINCT) and total revenue generated.
+- Patient Reliability: Tracked the "No-show" rate to provide data-driven insights for improving appointment reminder systems.
+- Data View: Created a VIEW to simplify monthly revenue reporting for recurring use.
